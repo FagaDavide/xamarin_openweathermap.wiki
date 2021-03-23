@@ -12,7 +12,7 @@ Ugo Crucy & Davide Faga
 * Affiche les informations de base de météo (pression, pluie, soleil, température,...)
 
 ### Nice to have
-* Une carte du global avec les températures
+* Une carte du globe avec les températures
 * Affiche la qualité de l'air (Carbon monoxide (CO), Ozone (O3), ...)
 
 
