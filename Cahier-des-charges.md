@@ -1,4 +1,4 @@
-### Xweather
+## Xweather
 Application fournissant à l'utilisateur la météo grâce à L'API openWeatherMap
 
 ## By
