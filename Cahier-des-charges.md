@@ -9,10 +9,12 @@ Ugo Crucy & Davide Faga
 ### Must to have
 * Géolocalisation pour proposer la météo de sa position
 * Champs de recherche d'une ville
-* Affiche les informations de base de météo (pression, pluie, soleil, température,...)
+* Affiche les informations de base de la météo courante(pression, pluie, soleil, température,...)
+
 
 ### Nice to have
 * Une carte du globe avec les températures
+* Historique futures et graphique des informations de la météo
 * Affiche la qualité de l'air (Carbon monoxide (CO), Ozone (O3), ...)
 
 
