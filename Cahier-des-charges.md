@@ -1,5 +1,5 @@
 # Xweather
-Application Xamarin fournissant à l'utilisateur la météo grâce à L'API openWeatherMap
+Application Xamarin.Forms fournissant à l'utilisateur la météo grâce à L'API openWeatherMap
 
 ## By
 Ugo Crucy & Davide Faga
