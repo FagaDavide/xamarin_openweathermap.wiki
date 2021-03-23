@@ -1,4 +1,4 @@
-## Xweather
+# Xweather
 Application fournissant à l'utilisateur la météo grâce à L'API openWeatherMap
 
 ## By
@@ -6,12 +6,12 @@ Ugo Crucy & Davide Faga
 
 ## Features App
 
-# Must to have
+### Must to have
 * Géolocalisation pour proposer la météo de sa position
 * Champs de recherche d'une ville
 * Affiche les informations de base de météo (pression, pluie, soleil, température,...)
 
-# Nice to have
+### Nice to have
 * Une carte du global avec les températures
 * Affiche la qualité de l'air (Carbon monoxide (CO), Ozone (O3), ...)
 
