@@ -10,6 +10,7 @@ Ugo Crucy & Davide Faga
 * Géolocalisation pour proposer la météo de sa position
 * Champs de recherche d'une ville
 * Affiche les informations de base de la météo courante(pression, pluie, soleil, température,...)
+* Rendu avec des icônes et des graphiques
 
 
 ### Nice to have
