@@ -11,10 +11,10 @@ Ugo Crucy & Davide Faga
 * Champs de recherche d'une ville
 * Affiche les informations de base de la météo courante(pression, pluie, soleil, température,...)
 * Rendu avec des icônes et des graphiques
+* Une carte du globe avec les températures
 
 
 ### Nice to have
-* Une carte du globe avec les températures
 * Historique futures et graphique des informations de la météo
 * Affiche la qualité de l'air (Carbon monoxide (CO), Ozone (O3), ...)
 
